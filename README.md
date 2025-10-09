@@ -63,11 +63,11 @@ This repository contains hands-on notebooks covering core concepts, statistical 
 | **Utilities**                  | Jupyter Notebook • Google Colab      |
 
 # 🧠 Learning Outcomes
-✅ Hands-on with data preprocessing, visualization, and modeling
-✅ Understanding statistical inference and hypothesis testing
-✅ Building, training, and evaluating ML models
-✅ Applying clustering, regression, and classification
-✅ Practical exposure to Python Data Science libraries
+ Hands-on with data preprocessing, visualization, and modeling
+, Understanding statistical inference and hypothesis testing
+, Building, training, and evaluating ML models
+, Applying clustering, regression, and classification
+, Practical exposure to Python Data Science libraries
 
 # 🧩 Future Scope
 Add Deep Learning models (CNNs, RNNs)
@@ -76,6 +76,7 @@ Integrate ML model tracking using MLflow
 Create interactive dashboards with Plotly/Dash
 
 # 🌟 Author
-👩‍💻 Shalini Saurav
+👩‍💻 Shalini Saurav 
+
 📚 B.Tech – Computer Science & Engineering (Data Science)
 💬 Exploring the art of making data speak through science.
